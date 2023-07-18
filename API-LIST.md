@@ -1,7 +1,7 @@
-# **AVAILABLE API'S**
+# **_AVAILABLE API'S_**
 
-#### `[Threads Downloader ](https://am1uth-apis.vercel.app/api/threads)`
-###### Example
+#### `https://am1uth-apis.vercel.app/api/threads`
+###### _Example_
 ```sh
 url=https://www.threads.net/am1uth/t/AbzHsnsn
 Dont add '/?igshid=xxxxx'
