@@ -1,7 +1,7 @@
 # **_AVAILABLE API'S_**
 
 ## 1.Threads Downloader
-###### USE : Get Threads Post direct download url and post caption 
+###### USE : Get Threads Post direct download url and caption 
 
 #### `https://am1uth-apis.vercel.app/api/threads`
 ###### _Example_
